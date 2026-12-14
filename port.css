@@ -14,9 +14,6 @@ body {
     color: #17233d;
 }
 
-
-/* NAVIGATION BAR */
-
 header {
     background-color: #f5f4ee;
     padding: 20px 30px;
@@ -48,9 +45,6 @@ nav a.active {
     border-bottom: 3px solid #17428e;
     padding-bottom: 8px;
 }
-
-
-/* HOME SECTION */
 
 .home {
     background-color: #c6d9f5;
@@ -93,9 +87,6 @@ nav a.active {
     background-color: #102b64;
 }
 
-
-/* CIRCULAR PROFILE PHOTO */
-
 .profile-image {
     width: 145px;
     height: 145px;
@@ -119,9 +110,6 @@ nav a.active {
 
     border-radius: 50%;
 }
-
-
-/* ABOUT SECTION */
 
 .about {
     padding: 30px 9%;
@@ -170,9 +158,6 @@ nav a.active {
     background-color: #ccc;
     border-radius: 10px;
 }
-
-
-/* SKILLS SECTION */
 
 .skills {
     background-color: #e8ebed;
@@ -272,9 +257,6 @@ nav a.active {
     font-size: 11px;
 }
 
-
-/* CONTACT SECTION */
-
 .contact {
     padding: 30px 9%;
 }
@@ -330,9 +312,6 @@ nav a.active {
     background-color: #237bb7;
 }
 
-
-/* FOOTER */
-
 footer {
     background-color: #263f69;
     color: white;
@@ -354,9 +333,6 @@ footer {
 
     font-size: 17px;
 }
-
-
-/* RESPONSIVE DESIGN */
 
 @media screen and (max-width: 700px) {
 
