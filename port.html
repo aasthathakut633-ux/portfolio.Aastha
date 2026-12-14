@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Personal Portfolio</title>
+
+    <link rel="stylesheet" href="port.css">
+</head>
+
+<body>
+
+
+    <header>
+        <h2 class="logo">Aastha Thakur </h2>
+
+        <nav>
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+
+    <!-- HOME SECTION -->
+    <section class="home" id="home">
+
+        <div class="home-content">
+
+            <h1>
+                Welcome to My Portfolio
+                <br>
+                Aastha Thakur
+            </h1>
+
+            <p>
+                First-year B.Tech CSE student at Alard College[NIAT]. Learning python ,CSS and Gen AI and building small projects on the way to software engineering or robotics.
+            </p>
+
+            <a href="#contact" class="btn">
+                Contact Me
+            </a>
+
+        </div>
+
+        <!-- PROFILE PHOTO -->
+        <div class="profile-image">
+            <img src="https://cdn.phototourl.com/anon/2026-11-25-d028b62c-398b-4012-9a0d-7aec57d1c3f8.jpg" alt="My Profile Photo">
+        </div>
+
+    </section>
+
+
+
+    <section class="about" id="about">
+
+        <div class="about-content">
+
+            <h2 class="section-title">About Me</h2>
+
+            <p>
+                Hi! I am a passionate student who loves
+                learning new technologies and developing
+                creative projects.
+
+                I enjoy exploring new ideas, improving my
+                skills and working with different technologies.
+            </p>
+            <p>
+                Curious, consistent, and excited to learn through hackathons, teamwork, and real-world problems.
+            </p>
+
+        </div>
+
+        <div class="about-image">
+            <img src="https://cdn.phototourl.com/anon/2026-11-25-4bed912c-1c47-4908-a871-36a5d3bfb97a.jpg" alt="About Me">
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section class="skills" id="skills">
+
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skill-container">
+
+            <div class="skill-box">
+                <h3>&lt;/&gt;</h3>
+                <p>HTML</p>
+            </div>
+
+            <div class="skill-box">
+                <h3>🎨</h3>
+                <p>CSS</p>
+            </div>
+
+            <div class="skill-box">
+                <h3>🐍</h3>
+                <p>Python</p>
+            </div>
+
+            <div class="skill-box">
+                <h3>💻</h3>
+                <p>C Programming</p>
+            </div>
+
+            <div class="skill-box">
+                <h3>👥</h3>
+                <p>Communication</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="projects" id="projects">
+
+        <h2 class="section-title">Projects</h2>
+
+        <div class="project-container">
+
+            <div class="project-box">
+
+                <img src="https://cdn.phototourl.com/anon/2026-11-25-d077f88f-2206-4913-905d-4b20113988da.jpg" alt="Project 1">
+
+                <div class="project-info">
+                    <h3>Medical analysis</h3>
+
+                    <p>
+                        This project builds a predictive model to estimate disease risk or classify medical conditions from structured clinical features or imaging data. After handling missing values, class imbalance, and patient-level train/test splits to prevent data leakage, models are evaluated using sensitivity (recall), specificity, and ROC curves rather than accuracy alone. The resulting prototype illustrates how data-driven screening can support clinical decision-making as a secondary check.
+                    </p>
+
+                    <a href="#">View Project</a>
+                </div>
+
+            </div>
+
+
+            <div class="project-box">
+
+                <img src="https://cdn.phototourl.com/anon/2026-11-25-b20c261f-c378-44fe-927c-1d9566247783.jpg" alt="Project 2">
+
+                <div class="project-info">
+                    <h3>Student Mate</h3>
+
+                    <p>
+                        It is a program which reminds student of their booking for vacation .
+                    </p>
+
+                    <a href="#">View Project</a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="contact" id="contact">
+
+        <h2 class="section-title">Contact</h2>
+
+        <div class="contact-container">
+
+            <div class="contact-info">
+
+                <p>Aastha Thakur</p>
+
+                <p>✉ aasthathakut633@gmailcom</p>
+
+                <p>Pune</p>
+
+            </div>
+
+
+            <form class="contact-form" onsubmit="sendMessage(event)">
+
+                <input type="text" placeholder="Full Name" required>
+
+                <input type="email" placeholder="Email Address" required>
+
+                <input type="text" placeholder="Subject" required>
+
+                <textarea placeholder="Message" required></textarea>
+
+                <button type="submit">
+                    Submit
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+
+    <footer>
+
+        <p>
+            © 2025 Aastha Thakur. All rights reserved.
+        </p>
+
+        <div class="social-links">
+
+            <a href="#">in</a>
+            <a href="#">●</a>
+            <a href="#">▶</a>
+            <a href="#">◎</a>
+
+        </div>
+
+    </footer>
+
+
+
+    <script>
+        function sendMessage(event) {
+
+            event.preventDefault();
+
+            alert("Thank you! Your message has been submitted.");
+
+            event.target.reset();
+
+        }
+    </script>
+
+</body>
+
+</html>
